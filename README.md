@@ -262,12 +262,5 @@ spring.jpa.hibernate.ddl-auto=update
 
 You do not need to manually create the student table.
 
-## Author
-
-**Ravi Sharma**
-
-GitHub: [Your GitHub Profile](https://github.com/)
-
----
 
 If you find this project useful, feel free to fork it, clone it, and use it for learning Spring Boot CRUD operations.
